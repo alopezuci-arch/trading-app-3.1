@@ -5813,3 +5813,584 @@ fecha,simbolo,score,precio,recomendacion,señales
 2026-12-22 20:31:16,IVZ,5,553.4,OBSERVAR,Golden Cross | RSI 36 rebote | Cruce MACD | BB zona baja | Stoch 47 | Rebote EMA50 | EMA semanal alcista
 2026-12-22 20:31:16,HD,3,6593.79,EVITAR,EMA alcista | Cruce MACD | Banda BB inferior | Rebote EMA50
 2026-12-22 20:31:16,HPQ,4,633.68,OBSERVAR,Golden Cross | RSI 52 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,GILD,3,3303.38,EVITAR,EMA alcista | RSI 40 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,IWM,2,5312.81,EVITAR,Golden Cross | RSI 45 rebote | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,FDS,3,6249.24,EVITAR,EMA alcista | RSI 43 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,TRMB,4,1148.34,OBSERVAR,Golden Cross | RSI 62 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,CDW,5,3760.25,OBSERVAR,EMA alcista | RSI 55 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,SPGI,5,9371.07,OBSERVAR,EMA alcista | RSI 47 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,AMGN,3,9465.83,EVITAR,EMA alcista | RSI 45 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,DUOL,5,3422.03,OBSERVAR,EMA alcista | RSI 58 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,PATH,1,181.65,EVITAR,Golden Cross | MACD positivo | BB zona baja
+2026-12-28 20:43:10,AMZN,3,5456.34,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,GRMN,4,5709.16,OBSERVAR,Golden Cross | RSI 52 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,FICO,2,12760.45,EVITAR,Golden Cross | RSI 47 óptimo | MACD positivo
+2026-12-28 20:43:10,NSC,4,6648.37,OBSERVAR,Golden Cross | RSI 49 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,LW,4,1011.68,OBSERVAR,Golden Cross | RSI 39 rebote | Cruce MACD | Stoch 47 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,DRI,5,4901.33,OBSERVAR,EMA alcista | RSI 59 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,KO,3,1889.78,EVITAR,EMA alcista | RSI 42 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,IBM,3,5618.48,EVITAR,EMA alcista | RSI 61 óptimo | MACD positivo
+2026-12-28 20:43:10,CSX,3,992.47,EVITAR,Golden Cross | RSI 39 rebote | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,CINF,3,3607.96,EVITAR,EMA alcista | RSI 40 rebote | MACD positivo | Cruce MACD
+2026-12-28 20:43:10,AOS,4,1229.06,OBSERVAR,RSI 31 rebote | Cruce MACD | BB zona baja | Stoch 41 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,VMC,4,5732.85,OBSERVAR,EMA alcista | RSI 56 óptimo | MACD positivo | Cruce MACD
+2026-12-28 20:43:10,APTV,2,748.92,EVITAR,Golden Cross | RSI 54 óptimo | MACD positivo
+2026-12-28 20:43:10,SMR,1,60.42,EVITAR,Golden Cross | RSI 44 rebote | MACD positivo
+2026-12-28 20:43:10,VWO,2,1039.95,EVITAR,Golden Cross | RSI 43 rebote | MACD positivo | BB zona baja
+2026-12-28 20:43:10,CVX,4,4237.13,OBSERVAR,Golden Cross | RSI 51 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,L,2,2115.93,EVITAR,Golden Cross | RSI 39 rebote | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,MSI,6,11352.72,COMPRAR ★★,EMA alcista | RSI 63 óptimo | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,MAR,5,8067.25,OBSERVAR,EMA alcista | RSI 33 rebote | Cruce MACD | BB zona baja | Stoch 31 | EMA semanal alcista
+2026-12-28 20:43:10,IR,3,1698.57,EVITAR,EMA alcista | RSI 42 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,IVVPESO.MX,2,151.5,EVITAR,Golden Cross | RSI 52 óptimo | MACD positivo
+2026-12-28 20:43:10,GOLD,2,755.47,EVITAR,Golden Cross | RSI 31 rebote | Cruce MACD | BB zona baja | Rebote EMA50
+2026-12-28 20:43:10,IEX,5,4588.19,OBSERVAR,Golden Cross | RSI 45 óptimo | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,CTAS,5,4576.64,OBSERVAR,EMA alcista | RSI 64 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,MTS.MC,2,1216.16,EVITAR,Golden Cross | RSI 51 óptimo | MACD positivo
+2026-12-28 20:43:10,PM,5,3703.12,OBSERVAR,Golden Cross | RSI 48 óptimo | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,EXPD,5,4063.14,OBSERVAR,EMA alcista | RSI 43 rebote | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,SHW,1,6874.92,EVITAR,EMA alcista | RSI 38 rebote | Cruce MACD
+2026-12-28 20:43:10,KRE,2,1223.39,EVITAR,Golden Cross | MACD positivo | BB zona baja | Stoch 33
+2026-12-28 20:43:10,DLR,2,3486.23,EVITAR,Golden Cross | RSI 65 óptimo | MACD positivo
+2026-12-28 20:43:10,FTNT,3,4031.39,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,EMR,5,3276.31,OBSERVAR,EMA alcista | RSI 52 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,UNP,3,5830.39,EVITAR,Golden Cross | RSI 43 rebote | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,AXP,3,6102.52,EVITAR,Golden Cross | RSI 48 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,COST,3,20992.24,EVITAR,EMA alcista | RSI 36 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,OTIS,3,1423.56,EVITAR,Golden Cross | Cruce MACD | Stoch 39 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,KTOS,0,653.75,EVITAR,Golden Cross | MACD positivo
+2026-12-28 20:43:10,DOW,4,528.43,OBSERVAR,Golden Cross | RSI 32 rebote | MACD positivo | Stoch 42 | EMA semanal alcista
+2026-12-28 20:43:10,INDA,5,1030.69,OBSERVAR,EMA alcista | RSI 34 rebote | Cruce MACD | Banda BB inferior | EMA semanal alcista
+2026-12-28 20:43:10,CELH,2,654.94,EVITAR,EMA alcista | RSI 38 rebote | Cruce MACD | BB zona baja
+2026-12-28 20:43:10,ORLY,4,1806.37,OBSERVAR,Golden Cross | RSI 45 rebote | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,TFX,5,3250.83,OBSERVAR,EMA alcista | RSI 38 rebote | Cruce MACD | Banda BB inferior | EMA semanal alcista
+2026-12-28 20:43:10,MCO,1,9690.78,EVITAR,Golden Cross | RSI 44 rebote | MACD positivo
+2026-12-28 20:43:10,AMAT,4,6028.17,OBSERVAR,Golden Cross | RSI 47 óptimo | MACD positivo | BB zona baja | Stoch 33
+2026-12-28 20:43:10,IVZ,4,557.3,OBSERVAR,Golden Cross | RSI 44 rebote | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,LIT,2,1096.08,EVITAR,Golden Cross | RSI 54 óptimo | MACD positivo
+2026-12-28 20:43:10,FTV,3,1293.56,EVITAR,EMA alcista | RSI 38 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,SPY,2,14701.19,EVITAR,Golden Cross | RSI 59 óptimo | MACD positivo
+2026-12-28 20:43:10,MCK,5,21876.71,OBSERVAR,EMA alcista | RSI 57 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,AMD,3,9554.59,EVITAR,Golden Cross | RSI 60 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,CBOE,4,7472.43,OBSERVAR,EMA alcista | RSI 43 rebote | Cruce MACD | Stoch 49 | EMA semanal alcista
+2026-12-28 20:43:10,EWH,4,439.25,OBSERVAR,Golden Cross | RSI 43 rebote | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,BALL,5,1299.34,OBSERVAR,EMA alcista | RSI 43 rebote | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,POOL,2,3959.52,EVITAR,EMA alcista | Cruce MACD | BB zona baja | Rebote EMA50
+2026-12-28 20:43:10,IFF,1,1565.69,EVITAR,Golden Cross | Cruce MACD | BB zona baja | Stoch 23
+2026-12-28 20:43:10,CHTR,2,3679.23,EVITAR,EMA alcista | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,MRK,5,2759.52,OBSERVAR,Golden Cross | RSI 40 rebote | MACD positivo | Stoch 49 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,VNO,3,751.79,EVITAR,EMA alcista | RSI 61 óptimo | MACD positivo
+2026-12-28 20:43:10,GRF.MC,5,212.39,OBSERVAR,Golden Cross | RSI 63 óptimo | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,TJX,2,2811.28,EVITAR,Golden Cross | RSI 57 óptimo | MACD positivo
+2026-12-28 20:43:10,CMG,4,734.87,OBSERVAR,EMA alcista | RSI 44 rebote | Cruce MACD | BB zona baja | EMA semanal alcista
+2026-12-28 20:43:10,BBAJIOO.MX,4,55.43,OBSERVAR,Golden Cross | RSI 53 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,VIS.MC,2,1142.67,EVITAR,Golden Cross | RSI 47 óptimo | MACD positivo
+2026-12-28 20:43:10,HST,2,479.46,EVITAR,Cruce MACD | BB zona baja | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,LOG.MC,6,793.07,COMPRAR ★★,EMA alcista | Cruce MACD | Banda BB inferior | Stoch 32 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,HERDEZ.MX,4,51.6,OBSERVAR,Golden Cross | RSI 34 rebote | MACD positivo | BB zona baja | Stoch 40 | Rebote EMA50
+2026-12-28 20:43:10,PANW,3,9930.06,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,GOOG,3,5698.81,EVITAR,Golden Cross | RSI 52 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,LDOS,4,2761.31,OBSERVAR,EMA alcista | RSI 53 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,BIO,5,7088.12,OBSERVAR,Golden Cross | RSI 41 rebote | MACD positivo | Cruce MACD | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,CVS,3,1591.87,EVITAR,Golden Cross | RSI 34 rebote | MACD positivo | BB zona baja | Stoch 44
+2026-12-28 20:43:10,GD,3,7583.41,EVITAR,EMA alcista | RSI 58 óptimo | MACD positivo
+2026-12-28 20:43:10,EWA,2,540.38,EVITAR,Golden Cross | RSI 38 rebote | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,PFG,1,1976.18,EVITAR,Golden Cross | RSI 38 rebote | MACD positivo
+2026-12-28 20:43:10,ROP,4,9051.36,OBSERVAR,EMA alcista | Cruce MACD | BB zona baja | Stoch 29 | EMA semanal alcista
+2026-12-28 20:43:10,NET,5,7818.91,OBSERVAR,EMA alcista | RSI 58 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,PRU,4,2231.19,OBSERVAR,Golden Cross | RSI 38 rebote | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,PG,4,3497.28,OBSERVAR,EMA alcista | RSI 46 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,EWJ,3,1779.1,EVITAR,Golden Cross | RSI 51 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,NI,2,869.74,EVITAR,Golden Cross | RSI 41 rebote | MACD positivo | Cruce MACD
+2026-12-28 20:43:10,DE,4,12725.91,OBSERVAR,Golden Cross | RSI 41 rebote | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,SRE,3,1574.15,EVITAR,Golden Cross | RSI 42 rebote | MACD positivo | Stoch 49 | Rebote EMA50
+2026-12-28 20:43:10,ANSS,1,155.67,EVITAR,Golden Cross | Cruce MACD | Banda BB inferior
+2026-12-28 20:43:10,EBAY,1,1933.38,EVITAR,Golden Cross | Cruce MACD | Banda BB inferior
+2026-12-28 20:43:10,WEC,3,2347.05,EVITAR,EMA alcista | RSI 44 rebote | MACD positivo | Cruce MACD
+2026-12-28 20:43:10,TDG,1,25927.41,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,FITB,2,940.81,EVITAR,Golden Cross | RSI 36 rebote | MACD positivo | Stoch 49
+2026-12-28 20:43:10,ALK,3,730.19,EVITAR,Golden Cross | RSI 57 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,SO,3,1880.72,EVITAR,EMA alcista | RSI 44 rebote | MACD positivo | Cruce MACD
+2026-12-28 20:43:10,XLI,2,3376.44,EVITAR,Golden Cross | RSI 56 óptimo | MACD positivo
+2026-12-28 20:43:10,ORBIA.MX,0,17.23,EVITAR,Golden Cross | Cruce MACD | BB zona baja
+2026-12-28 20:43:10,CAT,2,11655.51,EVITAR,Golden Cross | RSI 58 óptimo | MACD positivo
+2026-12-28 20:43:10,MU,2,14795.55,VENDER,Golden Cross | RSI 58 óptimo | MACD positivo | 🛑 Stop Loss -7.9%
+2026-12-28 20:43:10,MCHP,2,1349.0,EVITAR,Golden Cross | RSI 65 óptimo | MACD positivo
+2026-12-28 20:43:10,BKR,3,968.48,EVITAR,Golden Cross | RSI 54 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,INVH,3,560.48,EVITAR,EMA alcista | RSI 61 óptimo | MACD positivo
+2026-12-28 20:43:10,CF,5,2219.24,OBSERVAR,Golden Cross | RSI 37 rebote | MACD positivo | Cruce MACD | Stoch 47 | EMA semanal alcista
+2026-12-28 20:43:10,OXY,4,1054.48,OBSERVAR,Golden Cross | RSI 45 rebote | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,PAYX,5,2272.0,OBSERVAR,Golden Cross | RSI 46 óptimo | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,RHI,4,683.01,OBSERVAR,Golden Cross | RSI 36 rebote | Cruce MACD | BB zona baja | Stoch 28 | EMA semanal alcista
+2026-12-28 20:43:10,ATO,3,3324.29,EVITAR,Golden Cross | RSI 37 rebote | MACD positivo | Cruce MACD | Rebote EMA50
+2026-12-28 20:43:10,RIVN,3,251.63,EVITAR,Golden Cross | RSI 56 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,NUE,5,5527.6,OBSERVAR,EMA alcista | RSI 58 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,MDB,0,5603.95,EVITAR,Golden Cross | MACD positivo
+2026-12-28 20:43:10,PCAR,1,2139.02,EVITAR,Golden Cross | RSI 44 rebote | MACD positivo
+2026-12-28 20:43:10,PSA,3,6490.41,EVITAR,EMA alcista | RSI 37 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,GFNORTEO.MX,5,205.49,OBSERVAR,EMA alcista | RSI 59 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,TGT,6,3233.71,COMPRAR ★★,EMA alcista | RSI 32 rebote | Cruce MACD | BB zona baja | Stoch 25 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,MPWR,5,28481.19,OBSERVAR,EMA alcista | RSI 59 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,DHR,5,4759.89,OBSERVAR,EMA alcista | RSI 57 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,APPN,4,1135.1,OBSERVAR,EMA alcista | RSI 62 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,NKE,3,673.66,EVITAR,Golden Cross | RSI 48 óptimo | MACD positivo | Cruce MACD
+2026-12-28 20:43:10,TXN,3,5850.3,EVITAR,EMA alcista | RSI 60 óptimo | MACD positivo
+2026-12-28 20:43:10,EWG,3,814.4,EVITAR,Golden Cross | RSI 51 óptimo | MACD positivo | Volumen alto
+2026-12-28 20:43:10,DHI,0,2608.53,EVITAR,Golden Cross | Cruce MACD | BB zona baja
+2026-12-28 20:43:10,XLK,3,3324.29,EVITAR,Golden Cross | RSI 62 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,CLX,4,2070.54,OBSERVAR,EMA alcista | Cruce MACD | Banda BB inferior | EMA semanal alcista
+2026-12-28 20:43:10,EQIX,3,21389.18,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,EXR,4,3163.84,OBSERVAR,EMA alcista | RSI 48 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,IDXX,4,14556.57,OBSERVAR,EMA alcista | RSI 58 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,PH,4,19093.1,OBSERVAR,EMA alcista | Golden Cross | RSI 54 óptimo | MACD positivo
+2026-12-28 20:43:10,HAL,3,620.11,EVITAR,Golden Cross | RSI 49 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,SMCI,2,529.33,EVITAR,Golden Cross | RSI 63 óptimo | MACD positivo
+2026-12-28 20:43:10,NFLX,0,1287.69,EVITAR,Golden Cross | MACD positivo
+2026-12-28 20:43:10,LKQ,3,380.52,EVITAR,Golden Cross | RSI 49 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,JNJ,6,5176.15,COMPRAR ★★,Golden Cross | RSI 35 rebote | MACD positivo | Cruce MACD | Stoch 48 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,GL,3,2844.92,EVITAR,Golden Cross | MACD positivo | Cruce MACD | BB zona baja | Stoch 26
+2026-12-28 20:43:10,AMP,2,9619.41,EVITAR,Golden Cross | RSI 43 rebote | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,BR,3,3935.73,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,MAP.MC,3,87.46,EVITAR,Golden Cross | RSI 52 óptimo | MACD positivo | Volumen alto
+2026-12-28 20:43:10,IP,3,604.08,EVITAR,Golden Cross | RSI 40 rebote | MACD positivo | Cruce MACD | Stoch 47
+2026-12-28 20:43:10,PCG,3,298.81,EVITAR,EMA alcista | RSI 61 óptimo | MACD positivo
+2026-12-28 20:43:10,REGN,4,20726.08,OBSERVAR,EMA alcista | RSI 52 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,YPF,1,749.8,EVITAR,Golden Cross | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,AXON,1,8589.42,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,SCHW,2,1894.46,EVITAR,Golden Cross | RSI 62 óptimo | MACD positivo
+2026-12-28 20:43:10,HUM,5,8740.81,OBSERVAR,EMA alcista | RSI 57 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,PHM,0,2265.23,EVITAR,Golden Cross | Cruce MACD | BB zona baja
+2026-12-28 20:43:10,SMSNN.MX,3,68524.5,VENDER,Golden Cross | RSI 42 rebote | MACD positivo | Cruce MACD | Volumen alto | 🛑 Stop Loss -16.8%
+2026-12-28 20:43:10,FIS,2,499.77,EVITAR,Golden Cross | RSI 48 óptimo | MACD positivo
+2026-12-28 20:43:10,DXCM,2,1628.0,EVITAR,Golden Cross | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,BIIB,4,6042.6,OBSERVAR,EMA alcista | RSI 63 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,ILMN,2,4668.51,EVITAR,Golden Cross | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ROBO,3,1435.1,EVITAR,Golden Cross | RSI 65 óptimo | MACD positivo | Volumen alto
+2026-12-28 20:43:10,EWC,4,1154.11,OBSERVAR,Golden Cross | RSI 50 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,STZ,4,2603.65,OBSERVAR,EMA alcista | Cruce MACD | Banda BB inferior | EMA semanal alcista
+2026-12-28 20:43:10,FIBRAPL14.MX,3,91.38,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,PAYC,6,4941.34,COMPRAR ★★,EMA alcista | RSI 39 rebote | MACD positivo | Cruce MACD | Stoch 45 | EMA semanal alcista
+2026-12-28 20:43:10,HLT,5,7127.74,OBSERVAR,EMA alcista | RSI 34 rebote | Cruce MACD | BB zona baja | Stoch 35 | EMA semanal alcista
+2026-12-28 20:43:10,LH,4,7620.64,OBSERVAR,EMA alcista | RSI 47 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,DD,3,3060.32,EVITAR,EMA alcista | RSI 44 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,MRVL,2,3191.69,VENDER,Golden Cross | RSI 59 óptimo | MACD positivo | 🛑 Stop Loss -40.9%
+2026-12-28 20:43:10,VALE,2,192.6,EVITAR,Golden Cross | RSI 35 rebote | MACD positivo | BB zona baja
+2026-12-28 20:43:10,HUBS,0,3165.23,EVITAR,Golden Cross | Cruce MACD | BB zona baja
+2026-12-28 20:43:10,WU,2,120.34,EVITAR,Golden Cross | RSI 48 óptimo | MACD positivo
+2026-12-28 20:43:10,TER,4,4476.11,OBSERVAR,Golden Cross | RSI 51 óptimo | MACD positivo | BB zona baja | Stoch 33
+2026-12-28 20:43:10,PDD,3,1778.3,EVITAR,EMA alcista | RSI 56 óptimo | EMA semanal alcista
+2026-12-28 20:43:10,DVN,5,861.16,OBSERVAR,Golden Cross | RSI 52 óptimo | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,MDLZ,2,1284.98,EVITAR,Golden Cross | RSI 39 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,EIX,3,1294.56,EVITAR,EMA alcista | RSI 56 óptimo | MACD positivo
+2026-12-28 20:43:10,TEL,5,4405.54,OBSERVAR,EMA alcista | RSI 60 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,MPC,4,7253.15,OBSERVAR,Golden Cross | RSI 46 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,BABA,3,1658.16,EVITAR,Golden Cross | RSI 39 rebote | MACD positivo | Banda BB inferior
+2026-12-28 20:43:10,WFC,3,1584.7,EVITAR,Golden Cross | RSI 49 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,ARKW,0,2937.49,EVITAR,Golden Cross | MACD positivo
+2026-12-28 20:43:10,CMS,3,1414.44,EVITAR,EMA alcista | RSI 46 óptimo | MACD positivo
+2026-12-28 20:43:10,DVA,3,3303.98,EVITAR,Golden Cross | RSI 64 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,AC.MX,4,251.62,OBSERVAR,EMA alcista | RSI 52 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,ACHC,5,725.61,VENDER,EMA alcista | RSI 48 óptimo | MACD positivo | EMA semanal alcista | 🎯 Take Profit +63.1%
+2026-12-28 20:43:10,AIZ,3,6082.02,EVITAR,EMA alcista | RSI 35 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,GPC,3,2360.29,EVITAR,Golden Cross | RSI 38 rebote | MACD positivo | Cruce MACD | Rebote EMA50
+2026-12-28 20:43:10,BMY,3,1132.12,EVITAR,Golden Cross | Cruce MACD | BB zona baja | Stoch 35 | EMA semanal alcista
+2026-12-28 20:43:10,TAN,2,764.43,EVITAR,Golden Cross | RSI 57 óptimo | MACD positivo
+2026-12-28 20:43:10,MDT,5,1868.38,OBSERVAR,Golden Cross | RSI 52 óptimo | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,HRL,2,377.64,EVITAR,Golden Cross | RSI 37 rebote | MACD positivo | Cruce MACD
+2026-12-28 20:43:10,AIG,2,1548.97,EVITAR,Golden Cross | RSI 47 óptimo | MACD positivo
+2026-12-28 20:43:10,PEP,3,2816.46,EVITAR,EMA alcista | RSI 58 óptimo | MACD positivo
+2026-12-28 20:43:10,AVY,5,3505.04,OBSERVAR,Golden Cross | RSI 32 rebote | Cruce MACD | BB zona baja | Stoch 38 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,LNT,1,1418.88,EVITAR,EMA alcista | RSI 37 rebote | Cruce MACD
+2026-12-28 20:43:10,CTVA,3,155.08,EVITAR,Golden Cross | RSI 44 rebote | MACD positivo | BB zona baja | Stoch 46
+2026-12-28 20:43:10,CFG,2,1109.92,EVITAR,Golden Cross | RSI 37 rebote | MACD positivo | Stoch 48
+2026-12-28 20:43:10,HON,3,4682.95,EVITAR,EMA alcista | RSI 55 óptimo | MACD positivo
+2026-12-28 20:43:10,MO,5,1546.08,OBSERVAR,EMA alcista | RSI 43 rebote | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,ROK,2,8049.14,EVITAR,Golden Cross | RSI 59 óptimo | MACD positivo
+2026-12-28 20:43:10,KHC,2,492.6,EVITAR,EMA alcista | Golden Cross | RSI 40 rebote | Cruce MACD
+2026-12-28 20:43:10,ULTA,6,12045.99,COMPRAR ★★,EMA alcista | RSI 33 rebote | Cruce MACD | Banda BB inferior | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,HPQ,5,649.97,OBSERVAR,EMA alcista | RSI 59 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,LULU,3,1972.4,EVITAR,Golden Cross | RSI 54 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,WAB,4,5773.06,OBSERVAR,Golden Cross | RSI 46 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,STLD,4,4478.1,OBSERVAR,Golden Cross | RSI 50 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,LEN,0,1273.66,EVITAR,Golden Cross | Cruce MACD | BB zona baja
+2026-12-28 20:43:10,MAA,2,2453.15,EVITAR,EMA alcista | Golden Cross | MACD positivo
+2026-12-28 20:43:10,DTE,3,2740.11,EVITAR,EMA alcista | RSI 52 óptimo | MACD positivo
+2026-12-28 20:43:10,ORCL,0,2336.3,EVITAR,Golden Cross | MACD positivo
+2026-12-28 20:43:10,UHS,3,3962.61,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,TECL,2,1946.72,EVITAR,Golden Cross | RSI 59 óptimo | MACD positivo
+2026-12-28 20:43:10,MELI,3,30189.32,EVITAR,Golden Cross | RSI 58 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,AAL,2,243.17,EVITAR,Golden Cross | RSI 56 óptimo | MACD positivo
+2026-12-28 20:43:10,CDNS,2,5535.27,EVITAR,Golden Cross | RSI 45 rebote | Cruce MACD | Banda BB inferior
+2026-12-28 20:43:10,KIM,4,501.36,OBSERVAR,EMA alcista | RSI 49 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,BBWI,1,273.62,EVITAR,Golden Cross | Cruce MACD | Banda BB inferior
+2026-12-28 20:43:10,STT,2,3158.26,EVITAR,Golden Cross | RSI 46 óptimo | MACD positivo
+2026-12-28 20:43:10,ISRG,5,8713.34,OBSERVAR,EMA alcista | RSI 60 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,GIS,2,626.58,EVITAR,Golden Cross | RSI 36 rebote | MACD positivo | Cruce MACD
+2026-12-28 20:43:10,KMI,5,671.96,OBSERVAR,EMA alcista | RSI 56 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,EXC,1,879.69,EVITAR,Golden Cross | RSI 31 rebote | Cruce MACD | Rebote EMA50
+2026-12-28 20:43:10,JKHY,5,3183.74,OBSERVAR,Golden Cross | RSI 36 rebote | MACD positivo | Cruce MACD | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,TDY,3,13245.59,EVITAR,EMA alcista | RSI 58 óptimo | MACD positivo
+2026-12-28 20:43:10,GAPB.MX,4,443.39,OBSERVAR,EMA alcista | RSI 37 rebote | Cruce MACD | Stoch 48 | EMA semanal alcista
+2026-12-28 20:43:10,GEV,0,16181.29,EVITAR,Golden Cross | MACD positivo
+2026-12-28 20:43:10,VESTA.MX,3,72.43,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,BDX,3,4252.55,EVITAR,EMA alcista | RSI 43 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,MLM,3,11265.83,EVITAR,EMA alcista | RSI 63 óptimo | MACD positivo
+2026-12-28 20:43:10,RCL,6,6015.73,COMPRAR ★★,EMA alcista | RSI 39 rebote | Cruce MACD | Banda BB inferior | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,FER.MC,0,1244.62,EVITAR,EMA alcista | Cruce MACD
+2026-12-28 20:43:10,TFC,2,851.92,EVITAR,Golden Cross | RSI 33 rebote | MACD positivo | Stoch 49
+2026-12-28 20:43:10,AENA.MC,3,602.34,EVITAR,EMA alcista | RSI 41 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,CMCSA,3,547.84,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ASML,3,27801.06,EVITAR,Golden Cross | RSI 56 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,C,1,2229.3,EVITAR,Golden Cross | RSI 42 rebote | MACD positivo
+2026-12-28 20:43:10,SNOW,4,6015.93,OBSERVAR,Golden Cross | RSI 60 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,FDX,2,6283.68,EVITAR,Golden Cross | RSI 57 óptimo | MACD positivo
+2026-12-28 20:43:10,EME,2,13764.96,EVITAR,Golden Cross | RSI 63 óptimo | MACD positivo
+2026-12-28 20:43:10,RKLB,2,1076.78,EVITAR,Golden Cross | RSI 49 óptimo | Banda BB inferior
+2026-12-28 20:43:10,RJF,2,3071.67,EVITAR,Golden Cross | RSI 38 rebote | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,QCOM,3,3252.72,EVITAR,Golden Cross | RSI 56 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,FEMSAUBD.MX,4,240.88,VENDER,EMA alcista | RSI 32 rebote | Cruce MACD | BB zona baja | EMA semanal alcista | 🎯 Take Profit +20.0%
+2026-12-28 20:43:10,ARM,0,3699.34,VENDER,Golden Cross | MACD positivo | 🛑 Stop Loss -38.5%
+2026-12-28 20:43:10,OKLO,2,405.31,EVITAR,Golden Cross | RSI 60 óptimo | MACD positivo
+2026-12-28 20:43:10,O,4,1197.01,OBSERVAR,EMA alcista | RSI 52 óptimo | MACD positivo | Cruce MACD
+2026-12-28 20:43:10,VTR,3,1841.43,EVITAR,EMA alcista | RSI 62 óptimo | MACD positivo
+2026-12-28 20:43:10,JBHT,2,4501.19,EVITAR,Golden Cross | RSI 44 rebote | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,NVDA,2,2820.42,EVITAR,Golden Cross | RSI 59 óptimo | MACD positivo
+2026-12-28 20:43:10,DAL,2,1664.03,EVITAR,Golden Cross | RSI 56 óptimo | MACD positivo
+2026-12-28 20:43:10,FAST,6,1046.12,COMPRAR ★★,EMA alcista | RSI 47 óptimo | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,EOG,4,2947.64,OBSERVAR,Golden Cross | RSI 47 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,HBAN,1,268.65,EVITAR,Golden Cross | RSI 44 rebote | MACD positivo
+2026-12-28 20:43:10,GE,3,7155.41,EVITAR,EMA alcista | RSI 63 óptimo | MACD positivo
+2026-12-28 20:43:10,AJG,6,5740.81,COMPRAR ★★,EMA alcista | RSI 46 óptimo | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,OMAB.MX,4,247.75,OBSERVAR,EMA alcista | RSI 36 rebote | Cruce MACD | BB zona baja | EMA semanal alcista
+2026-12-28 20:43:10,TSM,2,6900.5,EVITAR,Golden Cross | RSI 53 óptimo | MACD positivo
+2026-12-28 20:43:10,CRM,3,3098.74,EVITAR,Golden Cross | MACD positivo | BB zona baja | EMA semanal alcista
+2026-12-28 20:43:10,CEG,3,5466.89,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,RF,3,489.0,EVITAR,Golden Cross | RSI 30 rebote | MACD positivo | BB zona baja | Stoch 43
+2026-12-28 20:43:10,UAL,2,2153.75,EVITAR,Golden Cross | RSI 58 óptimo | MACD positivo
+2026-12-28 20:43:10,ADBE,2,4129.43,EVITAR,Golden Cross | RSI 43 rebote | MACD positivo | Stoch 47
+2026-12-28 20:43:10,ASURB.MX,1,500.38,EVITAR,EMA alcista | RSI 42 rebote | Cruce MACD
+2026-12-28 20:43:10,SYK,1,5969.14,EVITAR,Golden Cross | RSI 35 rebote | Cruce MACD | Rebote EMA50
+2026-12-28 20:43:10,FMC,3,66.99,EVITAR,Golden Cross | RSI 41 rebote | MACD positivo | Banda BB inferior
+2026-12-28 20:43:10,PNW,4,1987.72,OBSERVAR,Golden Cross | RSI 35 rebote | MACD positivo | Cruce MACD | Stoch 47 | Rebote EMA50
+2026-12-28 20:43:10,TRV,3,7684.34,EVITAR,Golden Cross | Cruce MACD | Stoch 44 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,MHK,5,2711.25,OBSERVAR,EMA alcista | Cruce MACD | BB zona baja | Stoch 34 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,SNA,3,7033.48,EVITAR,Golden Cross | RSI 45 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,WHR,2,445.42,EVITAR,Golden Cross | RSI 46 óptimo | MACD positivo
+2026-12-28 20:43:10,RELY,5,539.38,OBSERVAR,EMA alcista | RSI 64 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ETR,2,2122.3,EVITAR,Golden Cross | RSI 48 óptimo | MACD positivo
+2026-12-28 20:43:10,LYB,4,942.8,OBSERVAR,Golden Cross | MACD positivo | BB zona baja | Stoch 30 | EMA semanal alcista
+2026-12-28 20:43:10,DBC,5,559.09,OBSERVAR,Golden Cross | RSI 33 rebote | MACD positivo | Banda BB inferior | EMA semanal alcista
+2026-12-28 20:43:10,SBAC,3,3837.29,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ROL,3,773.29,EVITAR,EMA alcista | RSI 58 óptimo | MACD positivo
+2026-12-28 20:43:10,ETN,2,6676.14,EVITAR,Golden Cross | RSI 54 óptimo | MACD positivo
+2026-12-28 20:43:10,LIN,3,10176.71,EVITAR,EMA alcista | RSI 41 rebote | MACD positivo | Cruce MACD
+2026-12-28 20:43:10,WYNN,3,1607.7,EVITAR,Golden Cross | RSI 42 rebote | Cruce MACD | BB zona baja | Stoch 31 | Rebote EMA50
+2026-12-28 20:43:10,PLUG,2,21.4,VENDER,Golden Cross | RSI 40 rebote | MACD positivo | BB zona baja | 🛑 Stop Loss -68.5%
+2026-12-28 20:43:10,DIA,3,10037.76,EVITAR,Golden Cross | RSI 51 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,DLTR,4,3059.72,OBSERVAR,EMA alcista | RSI 55 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,NDAQ,5,2283.05,OBSERVAR,EMA alcista | RSI 57 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,A,5,3684.8,OBSERVAR,EMA alcista | RSI 50 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,MCD,4,5748.62,OBSERVAR,EMA alcista | RSI 59 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,XLY,5,2360.58,OBSERVAR,EMA alcista | RSI 56 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,TPR,4,2610.42,OBSERVAR,EMA alcista | Golden Cross | RSI 59 óptimo | MACD positivo
+2026-12-28 20:43:10,CTSH,3,1216.72,EVITAR,Golden Cross | RSI 38 rebote | Cruce MACD | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,HD,3,6610.95,EVITAR,EMA alcista | Cruce MACD | BB zona baja | Stoch 31 | Rebote EMA50
+2026-12-28 20:43:10,PGR,3,4600.93,EVITAR,EMA alcista | RSI 53 óptimo | MACD positivo
+2026-12-28 20:43:10,Q.MX,5,201.08,OBSERVAR,EMA alcista | RSI 53 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,PCTY,3,3600.2,EVITAR,EMA alcista | RSI 41 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,APD,1,5916.19,EVITAR,Golden Cross | RSI 32 rebote | Cruce MACD | Rebote EMA50
+2026-12-28 20:43:10,ARKK,2,1507.56,EVITAR,Golden Cross | RSI 65 óptimo | MACD positivo
+2026-12-28 20:43:10,XLF,4,1115.06,OBSERVAR,Golden Cross | RSI 50 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,KOFUBL.MX,4,222.97,OBSERVAR,EMA alcista | RSI 35 rebote | Cruce MACD | BB zona baja | EMA semanal alcista
+2026-12-28 20:43:10,ACS.MC,0,1876.48,EVITAR,Golden Cross | MACD positivo
+2026-12-28 20:43:10,INFY,4,235.8,OBSERVAR,EMA alcista | Cruce MACD | Banda BB inferior | EMA semanal alcista
+2026-12-28 20:43:10,XLB,2,992.47,EVITAR,Golden Cross | RSI 40 rebote | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,OMC,3,1800.0,EVITAR,EMA alcista | RSI 41 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,FIVN,4,533.71,OBSERVAR,Golden Cross | RSI 54 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,UPS,5,2297.18,OBSERVAR,EMA alcista | RSI 48 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,KWEB,3,437.66,EVITAR,Golden Cross | RSI 57 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,ZS,5,5751.56,OBSERVAR,EMA alcista | RSI 58 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,MMM,4,3763.84,OBSERVAR,EMA alcista | RSI 47 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,ROST,2,3924.49,EVITAR,Golden Cross | RSI 51 óptimo | MACD positivo
+2026-12-28 20:43:10,FSLR,2,2981.69,EVITAR,Golden Cross | RSI 54 óptimo | MACD positivo
+2026-12-28 20:43:10,AFRM,0,1361.65,EVITAR,Golden Cross | MACD positivo
+2026-12-28 20:43:10,EXPE,1,4632.78,EVITAR,Golden Cross | RSI 36 rebote | Cruce MACD | BB zona baja
+2026-12-28 20:43:10,MGM,3,661.31,EVITAR,Golden Cross | RSI 53 óptimo | Cruce MACD | Stoch 46 | Rebote EMA50
+2026-12-28 20:43:10,GPN,4,1792.04,OBSERVAR,EMA alcista | RSI 38 rebote | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ARKG,5,894.82,OBSERVAR,Golden Cross | RSI 51 óptimo | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,VOLARA.MX,0,16.89,EVITAR,EMA alcista | Cruce MACD
+2026-12-28 20:43:10,NVR,0,95832.78,EVITAR,Golden Cross | Cruce MACD | BB zona baja
+2026-12-28 20:43:10,BIDU,3,1212.74,EVITAR,Golden Cross | RSI 42 rebote | MACD positivo | Banda BB inferior
+2026-12-28 20:43:10,VRT,2,3719.24,EVITAR,Golden Cross | RSI 58 óptimo | MACD positivo
+2026-12-28 20:43:10,PEG,3,1504.78,EVITAR,EMA alcista | RSI 50 óptimo | MACD positivo
+2026-12-28 20:43:10,ACN,6,4532.05,COMPRAR ★★,EMA alcista | RSI 34 rebote | Cruce MACD | BB zona baja | Stoch 38 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,PINFRA.MX,5,327.92,OBSERVAR,EMA alcista | RSI 59 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ON,3,1369.41,EVITAR,Golden Cross | RSI 58 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,SPG,3,4461.78,EVITAR,EMA alcista | RSI 41 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,NVCR,2,261.48,EVITAR,Golden Cross | RSI 64 óptimo | MACD positivo
+2026-12-28 20:43:10,MS,2,3341.51,EVITAR,Golden Cross | RSI 51 óptimo | MACD positivo
+2026-12-28 20:43:10,SNPS,4,8347.05,OBSERVAR,Golden Cross | RSI 55 óptimo | Cruce MACD | BB zona baja | EMA semanal alcista
+2026-12-28 20:43:10,ICLN,3,296.32,EVITAR,Golden Cross | RSI 54 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,KMB,2,2058.49,EVITAR,Golden Cross | Cruce MACD | BB zona baja | Stoch 29 | Rebote EMA50
+2026-12-28 20:43:10,ALB,2,1643.13,EVITAR,Golden Cross | RSI 47 óptimo | MACD positivo
+2026-12-28 20:43:10,XEL,2,1586.5,EVITAR,EMA alcista | RSI 45 rebote | MACD positivo
+2026-12-28 20:43:10,D,2,1338.35,EVITAR,EMA alcista | RSI 42 rebote | MACD positivo
+2026-12-28 20:43:10,NXPI,3,5374.52,EVITAR,EMA alcista | RSI 57 óptimo | MACD positivo
+2026-12-28 20:43:10,XYL,2,1956.17,EVITAR,Golden Cross | RSI 48 óptimo | MACD positivo
+2026-12-28 20:43:10,ESS,1,5620.47,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,BWXT,1,2796.25,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,ZBH,3,2115.53,EVITAR,EMA alcista | RSI 40 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,DOV,3,3916.52,EVITAR,Golden Cross | RSI 35 rebote | Cruce MACD | BB zona baja | Stoch 44 | Rebote EMA50
+2026-12-28 20:43:10,WMT,4,2474.65,OBSERVAR,EMA alcista | RSI 46 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,ZBRA,4,6636.43,OBSERVAR,Golden Cross | RSI 55 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ICE,6,3624.19,COMPRAR ★★,EMA alcista | RSI 59 óptimo | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,KR,6,1388.96,COMPRAR ★★,EMA alcista | RSI 48 óptimo | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,ABT,5,2143.5,OBSERVAR,EMA alcista | RSI 54 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,XOM,4,3208.93,OBSERVAR,Golden Cross | RSI 49 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,NOK,3,163.24,VENDER,Golden Cross | RSI 60 óptimo | MACD positivo | Rebote EMA50 | 🛑 Stop Loss -42.3%
+2026-12-28 20:43:10,VLO,4,7261.91,OBSERVAR,Golden Cross | RSI 60 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ZM,6,1751.33,COMPRAR ★★,Golden Cross | RSI 48 óptimo | MACD positivo | BB zona baja | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,TYL,3,8222.03,EVITAR,EMA alcista | RSI 40 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,APA,3,840.64,EVITAR,Golden Cross | RSI 41 rebote | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,J,5,2920.27,OBSERVAR,Golden Cross | RSI 37 rebote | Cruce MACD | BB zona baja | Stoch 38 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,FATE,3,18.34,EVITAR,Golden Cross | RSI 47 óptimo | MACD positivo | BB zona baja
+2026-12-28 20:43:10,MA,5,13596.15,OBSERVAR,EMA alcista | RSI 55 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ECL,6,6103.32,COMPRAR ★★,EMA alcista | RSI 47 óptimo | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,SLV,2,751.09,EVITAR,Golden Cross | RSI 37 rebote | MACD positivo | BB zona baja
+2026-12-28 20:43:10,LOW,3,4373.79,EVITAR,EMA alcista | RSI 32 rebote | Cruce MACD | BB zona baja | Stoch 31
+2026-12-28 20:43:10,SWK,4,2034.8,OBSERVAR,Golden Cross | RSI 34 rebote | Cruce MACD | Stoch 48 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,PLTR,3,4119.58,VENDER,EMA alcista | MACD positivo | EMA semanal alcista | 🎯 Take Profit +80.5%
+2026-12-28 20:43:10,KEY,3,361.14,EVITAR,Golden Cross | RSI 36 rebote | MACD positivo | BB zona baja | Stoch 42
+2026-12-28 20:43:10,CUERVO.MX,1,12.89,EVITAR,Golden Cross | MACD positivo | BB zona baja
+2026-12-28 20:43:10,NTRS,2,3121.33,EVITAR,Golden Cross | RSI 36 rebote | MACD positivo | Stoch 37
+2026-12-28 20:43:10,CIE.MC,5,646.73,OBSERVAR,EMA alcista | RSI 65 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,CNC,3,1278.83,EVITAR,Golden Cross | RSI 55 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,FCX,2,1021.43,EVITAR,Golden Cross | RSI 45 óptimo | MACD positivo
+2026-12-28 20:43:10,GNRC,3,4781.98,EVITAR,EMA alcista | RSI 64 óptimo | MACD positivo
+2026-12-28 20:43:10,OKE,5,1884.21,OBSERVAR,EMA alcista | RSI 56 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,EWU,1,925.18,EVITAR,Golden Cross | RSI 44 rebote | MACD positivo
+2026-12-28 20:43:10,AVGO,1,8005.64,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,CAG,5,273.92,OBSERVAR,Golden Cross | RSI 36 rebote | MACD positivo | Cruce MACD | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,ZTS,5,1682.75,OBSERVAR,EMA alcista | RSI 54 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,FE,1,915.23,EVITAR,Golden Cross | RSI 40 rebote | MACD positivo
+2026-12-28 20:43:10,ADP,6,6357.33,COMPRAR ★★,EMA alcista | RSI 51 óptimo | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,SMH,2,8950.23,EVITAR,Golden Cross | RSI 58 óptimo | MACD positivo
+2026-12-28 20:43:10,ACX.MC,0,331.97,EVITAR,Golden Cross | MACD positivo
+2026-12-28 20:43:10,QQQ,2,13491.64,EVITAR,Golden Cross | RSI 63 óptimo | MACD positivo
+2026-12-28 20:43:10,XLC,3,2328.63,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,VTRS,4,385.2,OBSERVAR,EMA alcista | RSI 35 rebote | Cruce MACD | BB zona baja | EMA semanal alcista
+2026-12-28 20:43:10,MNDY,2,1329.69,EVITAR,Golden Cross | RSI 48 óptimo | MACD positivo
+2026-12-28 20:43:10,SAN.MC,3,227.26,EVITAR,Golden Cross | RSI 52 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,XHB,1,1904.31,EVITAR,Golden Cross | RSI 31 rebote | Cruce MACD | BB zona baja
+2026-12-28 20:43:10,JD,0,545.55,EVITAR,Golden Cross | MACD positivo
+2026-12-28 20:43:10,ITW,4,5635.9,OBSERVAR,Golden Cross | RSI 51 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,MOS,1,444.72,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,CSCO,3,2624.95,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,FLR,3,1033.58,VENDER,EMA alcista | RSI 55 óptimo | MACD positivo | 🎯 Take Profit +18.3%
+2026-12-28 20:43:10,IAG.MC,2,116.82,EVITAR,EMA alcista | RSI 54 óptimo | Cruce MACD
+2026-12-28 20:43:10,TSLA,3,7659.65,EVITAR,EMA alcista | RSI 60 óptimo | MACD positivo
+2026-12-28 20:43:10,LHX,3,5437.33,EVITAR,EMA alcista | RSI 62 óptimo | MACD positivo
+2026-12-28 20:43:10,ABBV,5,5847.31,OBSERVAR,EMA alcista | RSI 57 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,NOC,5,11575.18,OBSERVAR,EMA alcista | RSI 54 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,USO,4,2698.31,OBSERVAR,Golden Cross | RSI 50 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,WST,4,7573.86,OBSERVAR,Golden Cross | RSI 56 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,AMCR,1,821.37,EVITAR,Golden Cross | Cruce MACD | BB zona baja | Stoch 30
+2026-12-28 20:43:10,ANA.MC,1,4007.83,EVITAR,Golden Cross | RSI 45 rebote | MACD positivo
+2026-12-28 20:43:10,REP.MC,4,602.56,OBSERVAR,Golden Cross | RSI 48 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,XLU,3,869.14,EVITAR,EMA alcista | RSI 49 óptimo | MACD positivo
+2026-12-28 20:43:10,APP,1,9945.72,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,YUM,4,3313.74,OBSERVAR,EMA alcista | RSI 48 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,CHPT,3,244.46,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,WY,3,386.89,EVITAR,Golden Cross | RSI 38 rebote | Cruce MACD | BB zona baja | Stoch 36 | Rebote EMA50
+2026-12-28 20:43:10,BOTZ,3,625.68,EVITAR,Golden Cross | RSI 64 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,UPST,2,355.64,EVITAR,Golden Cross | RSI 57 óptimo | MACD positivo
+2026-12-28 20:43:10,TLEVISACPO.MX,3,7.94,EVITAR,Golden Cross | RSI 55 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,ED,3,2348.24,EVITAR,EMA alcista | RSI 37 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,VRTX,4,10409.22,OBSERVAR,Golden Cross | RSI 36 rebote | Cruce MACD | BB zona baja | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,ACHR,2,56.48,EVITAR,Golden Cross | RSI 38 rebote | MACD positivo | BB zona baja
+2026-12-28 20:43:10,BAC,2,939.71,EVITAR,Golden Cross | RSI 55 óptimo | MACD positivo
+2026-12-28 20:43:10,MNST,2,883.58,EVITAR,Golden Cross | RSI 44 rebote | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,IBN,4,737.26,OBSERVAR,EMA alcista | RSI 47 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,PPL,3,667.19,EVITAR,Golden Cross | MACD positivo | Cruce MACD | Stoch 47 | Rebote EMA50
+2026-12-28 20:43:10,APH,2,1568.38,EVITAR,Golden Cross | RSI 56 óptimo | MACD positivo
+2026-12-28 20:43:10,PBR,4,327.77,OBSERVAR,Golden Cross | RSI 59 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,MTB,2,3824.85,EVITAR,Golden Cross | MACD positivo | BB zona baja | Stoch 39
+2026-12-28 20:43:10,BRO,3,1483.08,EVITAR,EMA alcista | RSI 43 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,ODFL,2,3441.94,EVITAR,Golden Cross | RSI 44 rebote | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,INCY,4,2275.48,OBSERVAR,Golden Cross | RSI 40 rebote | Cruce MACD | Banda BB inferior | EMA semanal alcista
+2026-12-28 20:43:10,FXI,3,624.68,EVITAR,Golden Cross | RSI 59 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,LCID,2,56.42,EVITAR,Golden Cross | RSI 64 óptimo | MACD positivo
+2026-12-28 20:43:10,SBUX,6,2147.98,COMPRAR ★★,EMA alcista | RSI 47 óptimo | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,VFC,6,355.94,COMPRAR ★★,EMA alcista | RSI 39 rebote | Cruce MACD | BB zona baja | Stoch 37 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,XLV,4,3614.83,OBSERVAR,EMA alcista | RSI 40 rebote | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,AI,1,93.26,EVITAR,Golden Cross | MACD positivo | BB zona baja
+2026-12-28 20:43:10,STX,0,11960.19,EVITAR,Golden Cross | MACD positivo
+2026-12-28 20:43:10,NTES,1,2209.59,EVITAR,Golden Cross | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,KLAC,4,2798.94,OBSERVAR,Golden Cross | RSI 50 óptimo | MACD positivo | BB zona baja | Stoch 38
+2026-12-28 20:43:10,BAX,4,524.35,OBSERVAR,EMA alcista | RSI 42 rebote | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,JPM,3,6202.25,EVITAR,Golden Cross | RSI 47 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,BKNG,3,3021.7,EVITAR,Golden Cross | RSI 54 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,CE,3,894.13,EVITAR,Golden Cross | RSI 47 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,XLP,3,1780.29,EVITAR,EMA alcista | RSI 39 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,AME,4,4814.53,OBSERVAR,Golden Cross | RSI 56 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,T,3,487.92,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,CRWD,5,5141.61,OBSERVAR,EMA alcista | RSI 58 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,CABK.MC,1,230.76,EVITAR,Golden Cross | RSI 38 rebote | MACD positivo
+2026-12-28 20:43:10,DUK,3,2572.99,EVITAR,EMA alcista | RSI 39 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,WALMEX.MX,5,49.52,OBSERVAR,EMA alcista | Cruce MACD | BB zona baja | Stoch 26 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,CBRE,3,2784.84,EVITAR,EMA alcista | RSI 55 óptimo | MACD positivo
+2026-12-28 20:43:10,HOOD,2,1473.72,EVITAR,Golden Cross | RSI 58 óptimo | MACD positivo
+2026-12-28 20:43:10,ENPH,2,444.93,VENDER,Golden Cross | RSI 60 óptimo | MACD positivo | 🛑 Stop Loss -49.9%
+2026-12-28 20:43:10,HCA,3,10248.37,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,SOFI,2,261.88,EVITAR,Golden Cross | RSI 56 óptimo | MACD positivo
+2026-12-28 20:43:10,WMB,3,1472.43,EVITAR,EMA alcista | RSI 56 óptimo | MACD positivo
+2026-12-28 20:43:10,TEF.MC,1,79.18,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,RVTY,5,3144.82,OBSERVAR,EMA alcista | RSI 51 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,BBVA.MC,3,463.23,EVITAR,Golden Cross | RSI 49 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,CCJ,2,1330.79,EVITAR,Golden Cross | RSI 57 óptimo | MACD positivo
+2026-12-28 20:43:10,XLRE,1,899.09,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,AMT,3,4069.71,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,PLD,1,2653.22,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,HWM,1,4962.54,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,HAS,6,2158.53,COMPRAR ★★,EMA alcista | RSI 41 rebote | Cruce MACD | BB zona baja | Stoch 27 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,GCC.MX,3,172.38,EVITAR,Golden Cross | RSI 56 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,COP,4,2733.94,OBSERVAR,Golden Cross | RSI 52 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ADI,3,7173.22,EVITAR,Golden Cross | RSI 59 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,COO,2,1166.76,EVITAR,Golden Cross | RSI 34 rebote | Cruce MACD | BB zona baja | Rebote EMA50
+2026-12-28 20:43:10,STE,4,5014.8,OBSERVAR,EMA alcista | RSI 34 rebote | Cruce MACD | Stoch 40 | EMA semanal alcista
+2026-12-28 20:43:10,TTWO,2,4193.23,EVITAR,Golden Cross | RSI 35 rebote | Cruce MACD | BB zona baja | Rebote EMA50
+2026-12-28 20:43:10,MRNA,3,4658.36,EVITAR,EMA alcista | RSI 37 rebote | BB zona baja | EMA semanal alcista
+2026-12-28 20:43:10,DPZ,3,7603.12,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,AEE,2,2181.02,EVITAR,Golden Cross | RSI 40 rebote | MACD positivo | Cruce MACD
+2026-12-28 20:43:10,ELE.MC,4,944.51,OBSERVAR,EMA alcista | RSI 41 rebote | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,NOW,3,1584.31,EVITAR,Golden Cross | RSI 43 rebote | MACD positivo | BB zona baja | Stoch 41
+2026-12-28 20:43:10,NRG,1,2145.49,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,CME,6,6414.86,COMPRAR ★★,EMA alcista | RSI 55 óptimo | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,DDOG,2,3859.99,EVITAR,Golden Cross | RSI 61 óptimo | MACD positivo
+2026-12-28 20:43:10,VTI,2,7244.0,EVITAR,Golden Cross | RSI 59 óptimo | MACD positivo
+2026-12-28 20:43:10,PSX,4,5059.49,OBSERVAR,Golden Cross | RSI 54 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,AAPL,5,6852.02,OBSERVAR,EMA alcista | RSI 45 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,EEM,3,1128.04,EVITAR,Golden Cross | RSI 47 óptimo | MACD positivo | BB zona baja
+2026-12-28 20:43:10,RMD,5,4814.33,OBSERVAR,EMA alcista | RSI 55 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,SLB,5,939.22,OBSERVAR,Golden Cross | RSI 49 óptimo | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,GOOGL,3,5784.41,EVITAR,Golden Cross | RSI 52 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,EWQ,1,843.36,EVITAR,Golden Cross | RSI 44 rebote | MACD positivo
+2026-12-28 20:43:10,IT,5,3472.59,OBSERVAR,Golden Cross | RSI 37 rebote | MACD positivo | BB zona baja | Stoch 38 | EMA semanal alcista
+2026-12-28 20:43:10,BWA,2,989.18,EVITAR,Golden Cross | RSI 48 óptimo | MACD positivo
+2026-12-28 20:43:10,BLK,4,22677.97,OBSERVAR,Golden Cross | RSI 53 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,RSG,6,5000.37,COMPRAR ★★,EMA alcista | RSI 50 óptimo | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,CI,3,5289.12,EVITAR,Golden Cross | RSI 45 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,CEMEXCPO.MX,2,18.25,EVITAR,Golden Cross | RSI 30 rebote | Cruce MACD | BB zona baja | Stoch 32
+2026-12-28 20:43:10,HDB,5,558.1,OBSERVAR,EMA alcista | RSI 43 rebote | Cruce MACD | Banda BB inferior | EMA semanal alcista
+2026-12-28 20:43:10,ZION,2,1122.96,EVITAR,Golden Cross | RSI 36 rebote | MACD positivo | Stoch 49
+2026-12-28 20:43:10,ARE,2,801.34,EVITAR,Golden Cross | RSI 62 óptimo | MACD positivo
+2026-12-28 20:43:10,CL,5,1912.08,OBSERVAR,EMA alcista | RSI 36 rebote | Cruce MACD | BB zona baja | Stoch 47 | EMA semanal alcista
+2026-12-28 20:43:10,META,3,14504.02,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,TSCO,4,739.85,OBSERVAR,EMA alcista | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,LYV,4,3889.15,OBSERVAR,EMA alcista | RSI 58 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,TMO,5,14469.28,OBSERVAR,EMA alcista | RSI 57 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,NEE,2,1676.18,EVITAR,EMA alcista | RSI 39 rebote | MACD positivo
+2026-12-28 20:43:10,CB,3,7241.21,EVITAR,EMA alcista | RSI 35 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,PFE,3,532.61,EVITAR,Golden Cross | Cruce MACD | BB zona baja | Stoch 34 | EMA semanal alcista
+2026-12-28 20:43:10,HSIC,2,1712.21,EVITAR,Golden Cross | RSI 52 óptimo | MACD positivo
+2026-12-28 20:43:10,WDAY,4,3307.17,OBSERVAR,Golden Cross | RSI 43 rebote | MACD positivo | Stoch 49 | EMA semanal alcista
+2026-12-28 20:43:10,CRL,5,7184.77,OBSERVAR,EMA alcista | RSI 63 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,SAP,5,4079.06,OBSERVAR,Golden Cross | RSI 49 óptimo | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,DG,5,2880.36,OBSERVAR,EMA alcista | RSI 60 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ADSK,2,4320.04,EVITAR,Golden Cross | Cruce MACD | BB zona baja | EMA semanal alcista
+2026-12-28 20:43:10,SYF,1,1270.27,EVITAR,Golden Cross | RSI 39 rebote | MACD positivo
+2026-12-28 20:43:10,TSN,4,1276.44,OBSERVAR,EMA alcista | RSI 51 óptimo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,FISV,4,1014.66,OBSERVAR,Golden Cross | RSI 35 rebote | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,AKAM,1,2333.31,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,GMEXICOB.MX,2,218.0,EVITAR,Golden Cross | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,NTAP,4,3991.67,OBSERVAR,EMA alcista | Golden Cross | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,IQV,3,5485.6,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ANET,3,4662.64,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,SYY,3,1583.31,EVITAR,Golden Cross | RSI 37 rebote | MACD positivo | Cruce MACD | Stoch 48
+2026-12-28 20:43:10,RTX,5,4193.23,OBSERVAR,EMA alcista | RSI 63 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,UNG,2,178.07,EVITAR,RSI 40 rebote | Cruce MACD | Volumen alto | Banda BB inferior
+2026-12-28 20:43:10,AWK,5,3061.71,OBSERVAR,EMA alcista | RSI 34 rebote | Cruce MACD | BB zona baja | Stoch 32 | EMA semanal alcista
+2026-12-28 20:43:10,NEM,4,2147.58,OBSERVAR,Golden Cross | RSI 40 rebote | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,GM,5,1808.36,OBSERVAR,EMA alcista | RSI 63 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,PNR,3,1326.51,EVITAR,EMA alcista | RSI 35 rebote | Cruce MACD | BB zona baja | Stoch 39
+2026-12-28 20:43:10,GS,2,16259.92,EVITAR,Golden Cross | RSI 56 óptimo | MACD positivo
+2026-12-28 20:43:10,IBE.MC,5,508.47,OBSERVAR,EMA alcista | RSI 50 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,ALL,5,5248.95,OBSERVAR,EMA alcista | RSI 45 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,UDR,1,769.91,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,AZO,2,61130.82,EVITAR,Golden Cross | RSI 40 rebote | Cruce MACD | Stoch 37 | Rebote EMA50
+2026-12-28 20:43:10,TCEHY,2,891.44,EVITAR,Golden Cross | RSI 57 óptimo | MACD positivo
+2026-12-28 20:43:10,EFX,4,3459.56,OBSERVAR,Golden Cross | RSI 36 rebote | Cruce MACD | Stoch 47 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,URA,2,603.78,EVITAR,Golden Cross | RSI 57 óptimo | MACD positivo
+2026-12-28 20:43:10,JCI,2,2826.41,EVITAR,Golden Cross | RSI 61 óptimo | MACD positivo
+2026-12-28 20:43:10,FANG,4,3480.76,OBSERVAR,Golden Cross | RSI 43 rebote | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,MSCI,3,12978.83,EVITAR,EMA alcista | RSI 45 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,VZ,3,1022.13,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,GLD,3,6549.83,EVITAR,Golden Cross | RSI 36 rebote | MACD positivo | Banda BB inferior
+2026-12-28 20:43:10,BILL,6,1228.47,COMPRAR ★★,EMA alcista | RSI 53 óptimo | Cruce MACD | BB zona baja | Stoch 32 | EMA semanal alcista
+2026-12-28 20:43:10,MTD,6,33598.21,COMPRAR ★★,EMA alcista | RSI 47 óptimo | MACD positivo | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,INTU,4,5578.96,OBSERVAR,Golden Cross | RSI 57 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,F,2,249.93,EVITAR,Golden Cross | RSI 58 óptimo | MACD positivo
+2026-12-28 20:43:10,NU,2,262.77,EVITAR,Golden Cross | RSI 64 óptimo | MACD positivo
+2026-12-28 20:43:10,BBY,5,1894.66,OBSERVAR,Golden Cross | RSI 36 rebote | Cruce MACD | BB zona baja | Stoch 42 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,FUNO11.MX,4,36.79,VENDER,EMA alcista | RSI 49 óptimo | Cruce MACD | EMA semanal alcista | 🎯 Take Profit +25.5%
+2026-12-28 20:43:10,CHD,5,2163.7,OBSERVAR,EMA alcista | Cruce MACD | Banda BB inferior | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,USB,2,1064.53,EVITAR,Golden Cross | RSI 35 rebote | MACD positivo | Stoch 50
+2026-12-28 20:43:10,CIBR,3,2363.57,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,MET,4,1843.99,OBSERVAR,Golden Cross | RSI 36 rebote | MACD positivo | Stoch 49 | EMA semanal alcista
+2026-12-28 20:43:10,ALPEKA.MX,4,14.59,OBSERVAR,Golden Cross | RSI 64 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,SOXX,2,2823.63,EVITAR,Golden Cross | RSI 59 óptimo | MACD positivo
+2026-12-28 20:43:10,EWT,4,1505.57,OBSERVAR,Golden Cross | RSI 48 óptimo | MACD positivo | BB zona baja | Stoch 50
+2026-12-28 20:43:10,RXRX,2,56.83,EVITAR,Golden Cross | RSI 41 rebote | MACD positivo | BB zona baja
+2026-12-28 20:43:10,UNH,3,7061.35,EVITAR,Golden Cross | RSI 47 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,CNP,2,812.51,EVITAR,EMA alcista | RSI 42 rebote | MACD positivo
+2026-12-28 20:43:10,MKC,0,963.7,EVITAR,Golden Cross | RSI 42 rebote | Cruce MACD
+2026-12-28 20:43:10,ITX.MC,5,1270.53,OBSERVAR,EMA alcista | RSI 50 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,MEL.MC,1,247.01,EVITAR,EMA alcista | RSI 34 rebote | Cruce MACD
+2026-12-28 20:43:10,LUV,3,859.99,EVITAR,Golden Cross | RSI 43 rebote | MACD positivo | Cruce MACD | Rebote EMA50
+2026-12-28 20:43:10,ARKF,2,820.93,EVITAR,Golden Cross | RSI 64 óptimo | MACD positivo
+2026-12-28 20:43:10,AEP,2,2528.4,EVITAR,Golden Cross | RSI 47 óptimo | MACD positivo
+2026-12-28 20:43:10,MSFT,4,9243.07,OBSERVAR,Golden Cross | RSI 52 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,FIBRAMQ12.MX,5,44.0,OBSERVAR,Golden Cross | RSI 52 óptimo | MACD positivo | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,XLE,4,1238.62,OBSERVAR,Golden Cross | RSI 51 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,VRSN,3,6837.09,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,AON,3,6577.9,EVITAR,EMA alcista | RSI 42 rebote | MACD positivo | Cruce MACD
+2026-12-28 20:43:10,EMN,2,1120.77,EVITAR,Golden Cross | RSI 36 rebote | MACD positivo | Stoch 50
+2026-12-28 20:43:10,CLNX.MC,3,568.36,EVITAR,EMA alcista | RSI 56 óptimo | MACD positivo
+2026-12-28 20:43:10,NEMAKA.MX,3,3.28,EVITAR,EMA alcista | RSI 62 óptimo | MACD positivo
+2026-12-28 20:43:10,DANHOS13.MX,5,29.91,OBSERVAR,EMA alcista | RSI 64 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,INTC,2,1155.78,EVITAR,Golden Cross | RSI 55 óptimo | MACD positivo
+2026-12-28 20:43:10,AFL,3,2331.32,EVITAR,Golden Cross | Cruce MACD | Stoch 43 | Rebote EMA50 | EMA semanal alcista
+2026-12-28 20:43:10,LRCX,4,3669.08,OBSERVAR,Golden Cross | RSI 47 óptimo | MACD positivo | BB zona baja | Stoch 45
+2026-12-28 20:43:10,ALGN,3,2902.46,EVITAR,Golden Cross | RSI 32 rebote | MACD positivo | Cruce MACD | BB zona baja
+2026-12-28 20:43:10,PWR,3,13304.91,EVITAR,EMA alcista | RSI 63 óptimo | MACD positivo
+2026-12-28 20:43:10,EWY,3,2481.22,EVITAR,Golden Cross | RSI 47 óptimo | MACD positivo | BB zona baja
+2026-12-28 20:43:10,IBB,3,4393.9,EVITAR,EMA alcista | RSI 40 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,LVS,4,729.69,OBSERVAR,Golden Cross | RSI 50 óptimo | MACD positivo | Cruce MACD | Rebote EMA50
+2026-12-28 20:43:10,TXT,2,1639.75,EVITAR,Golden Cross | RSI 56 óptimo | MACD positivo
+2026-12-28 20:43:10,LABB.MX,4,13.19,OBSERVAR,Golden Cross | RSI 35 rebote | MACD positivo | Cruce MACD | BB zona baja | Stoch 43
+2026-12-28 20:43:10,ALLE,5,3627.67,OBSERVAR,EMA alcista | RSI 35 rebote | Cruce MACD | BB zona baja | Stoch 43 | EMA semanal alcista
+2026-12-28 20:43:10,WDC,0,7092.5,EVITAR,Golden Cross | MACD positivo
+2026-12-28 20:43:10,ADM,2,1250.96,EVITAR,Golden Cross | RSI 37 rebote | MACD positivo | Stoch 50
+2026-12-28 20:43:10,URI,3,22557.73,EVITAR,EMA alcista | RSI 50 óptimo | MACD positivo
+2026-12-28 20:43:10,TMUS,3,3398.44,EVITAR,EMA alcista | RSI 53 óptimo | MACD positivo
+2026-12-28 20:43:10,ELV,3,7768.45,EVITAR,Golden Cross | RSI 54 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,EL,4,2032.27,OBSERVAR,EMA alcista | Cruce MACD | Banda BB inferior | EMA semanal alcista
+2026-12-28 20:43:10,JETS,3,557.2,EVITAR,Golden Cross | RSI 52 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,BA,1,3217.39,EVITAR,Golden Cross | RSI 45 rebote | MACD positivo
+2026-12-28 20:43:10,KEYS,3,6106.3,EVITAR,Golden Cross | RSI 58 óptimo | MACD positivo | Rebote EMA50
+2026-12-28 20:43:10,CPB,1,425.32,EVITAR,Golden Cross | Cruce MACD | Stoch 46 | Rebote EMA50
+2026-12-28 20:43:10,ENG.MC,4,379.33,OBSERVAR,EMA alcista | RSI 38 rebote | Cruce MACD | BB zona baja | EMA semanal alcista
+2026-12-28 20:43:10,FMTY14.MX,3,17.39,EVITAR,EMA alcista | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,HSY,2,3611.84,EVITAR,EMA alcista | RSI 49 óptimo | Cruce MACD
+2026-12-28 20:43:10,EWZ,2,598.61,EVITAR,Golden Cross | RSI 51 óptimo | MACD positivo
+2026-12-28 20:43:10,TROW,3,1889.78,EVITAR,Golden Cross | MACD positivo | Cruce MACD | BB zona baja | Stoch 45
+2026-12-28 20:43:10,LMT,5,12434.97,OBSERVAR,EMA alcista | RSI 53 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,EW,3,2100.0,EVITAR,EMA alcista | RSI 36 rebote | Cruce MACD | EMA semanal alcista
+2026-12-28 20:43:10,BSX,1,936.13,EVITAR,EMA alcista | MACD positivo
+2026-12-28 20:43:10,MAS,1,1535.83,EVITAR,EMA alcista | Cruce MACD | BB zona baja
+2026-12-28 20:43:10,EWX,4,1214.43,OBSERVAR,Golden Cross | RSI 48 óptimo | MACD positivo | Volumen alto | BB zona baja
+2026-12-28 20:43:10,FIBRAHD15.MX,5,2.23,OBSERVAR,EMA alcista | RSI 56 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,PYPL,4,1133.01,OBSERVAR,Golden Cross | RSI 46 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,GWW,4,28295.95,OBSERVAR,EMA alcista | RSI 36 rebote | Cruce MACD | BB zona baja | EMA semanal alcista
+2026-12-28 20:43:10,HPE,4,988.39,OBSERVAR,Golden Cross | RSI 65 óptimo | MACD positivo | EMA semanal alcista
+2026-12-28 20:43:10,IRM,0,2294.49,EVITAR,Golden Cross | MACD positivo
